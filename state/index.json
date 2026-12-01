@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-11-28T22:07:57.465383Z",
+  "last_run_at": "2026-12-01T22:12:39.937775Z",
   "items": {
     "1578146742": {
       "status": "pending",
@@ -335,7 +335,7 @@
       "content_hash": null,
       "reason": "fetch_failed: 非 HTML コンテンツ: application/pdf; charset=utf-8",
       "summarized_at": null,
-      "updated_at": "2026-11-28T22:07:57.461853Z"
+      "updated_at": "2026-12-01T22:12:39.934797Z"
     },
     "1783046248": {
       "status": "summarized",
@@ -398,7 +398,7 @@
       "content_hash": null,
       "reason": "fetch_failed: HTTP 403",
       "summarized_at": null,
-      "updated_at": "2026-11-28T22:07:54.599120Z"
+      "updated_at": "2026-12-01T22:12:37.157815Z"
     },
     "1868690546": {
       "status": "summarized",
@@ -518,6 +518,20 @@
       "reason": null,
       "summarized_at": "2026-10-28T22:10:45.774575Z",
       "updated_at": "2026-10-28T22:10:45.774573Z"
+    },
+    "1948278217": {
+      "status": "summarized",
+      "content_hash": "sha256:cbb0e85511625d0fa28af7409a1b831fc59929ae699824abe927cacd0caf4638",
+      "reason": null,
+      "summarized_at": "2026-12-01T22:12:30.441781Z",
+      "updated_at": "2026-12-01T22:12:30.441779Z"
+    },
+    "1948277848": {
+      "status": "summarized",
+      "content_hash": "sha256:5b4f8177ee40558b3b00e867745d5e4b9f9689d14e1232a8953400d28276541e",
+      "reason": null,
+      "summarized_at": "2026-12-01T22:12:34.398925Z",
+      "updated_at": "2026-12-01T22:12:34.398923Z"
     }
   }
 }

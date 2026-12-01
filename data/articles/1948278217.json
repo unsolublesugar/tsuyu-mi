@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1948278217,
+  "collection_id": 56182051,
+  "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+  "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
+  "domain": "zenn.dev",
+  "created_at": "2026-11-29T16:57:00.918000Z",
+  "fetched_at": "2026-12-01T22:12:28.975486Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 4525,
+  "content_hash": "sha256:cbb0e85511625d0fa28af7409a1b831fc59929ae699824abe927cacd0caf4638",
+  "summary_input_type": "fulltext",
+  "topic": "GitHub Actionsから長命なクレデンシャルを排除しGitHub App Tokenを安全に発行するソフトウェア「GATES」の解説",
+  "summary_3lines": [
+    "GitHub ActionsにおけるGitHub App Private Keyの管理課題と漏えいリスクについて解説している。",
+    "GitHub OIDCとAWS KMSの署名機能を活用し、鍵の平文を扱わずにトークンを払い出すシステム「GATES」を提案している。",
+    "AWS Lambda Invoke APIを利用した認証・認可の設計や、スコープを絞ったベンダーロックインの利点を説明している。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "GitHub Actionsでのセキュアなクレデンシャル管理やAWS KMSを応用した署名手法の具体的な設計が学べるため。",
+  "defer_reason": "GATESの導入を直近で検討していない場合、一般的なOIDC認証の仕組みだけでも概ね理解できるため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "GitHub Actions",
+    "GitHub App",
+    "AWS KMS",
+    "OIDC",
+    "セキュリティ"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-01T22:12:30.441758Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}
