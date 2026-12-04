@@ -1,0 +1,46 @@
+{
+  "raindrop_id": 1952266124,
+  "collection_id": 56182051,
+  "title": "【Cursor pstack】AIエージェントに開発を任せる環境をつくる ―月2,500件のPRを支えた開発基盤とは？",
+  "url": "https://zenn.dev/sc30gsw/books/080faba713547b",
+  "domain": "zenn.dev",
+  "created_at": "2026-12-02T01:18:27.319000Z",
+  "fetched_at": "2026-12-04T22:08:22.366714Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 344,
+  "content_hash": "sha256:8bbf4b0af9e9ea25d9221f5188843a7d27f7a4abe3220462897a36494fba5113",
+  "summary_input_type": "metadata",
+  "topic": "Cursorのpstackを活用してAIエージェントに開発を任せる環境構築を解説する実践ガイド",
+  "summary_3lines": [
+    "月2,500件のPRを支えた開発基盤をベースに、AIエージェントに開発を任せる環境づくりを解説しています。",
+    "成果物の検証仕組みやPlaybook、Principle、Skillなどの全項目を全48章で網羅しています。",
+    "自身のアプリに検証スキルを作成する方法や、調査・設計・計画をエージェントと進める手法が学べます。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "AIエージェントを活用した開発プロセスの具体的な構築手法が網羅されており、実践的な環境づくりのヒントがすぐ得られるため。",
+  "defer_reason": "書籍形式のまとまったコンテンツのため、実際にAI開発環境の構築に着手するタイミングまで後回しにしても問題ないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "Cursor",
+    "AIエージェント",
+    "開発基盤",
+    "pstack"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-04T22:08:23.505161Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}

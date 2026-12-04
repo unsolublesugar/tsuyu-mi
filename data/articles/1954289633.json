@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1954289633,
+  "collection_id": 56182051,
+  "title": "2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ",
+  "url": "https://zenn.dev/bitkey_dev/articles/14e14a3f223874",
+  "domain": "zenn.dev",
+  "created_at": "2026-12-03T15:41:35.816000Z",
+  "fetched_at": "2026-12-04T22:08:09.868754Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 11958,
+  "content_hash": "sha256:fab3660d409f8e5a2f3a8d8fce648ed6b514a31b077a027653f8dc8ed229fc54",
+  "summary_input_type": "fulltext",
+  "topic": "パターン網羅型の2000件のリグレッションテストを捨て、ユーザーストーリーベースのPlaywrightによるE2Eテストへ刷新した事例",
+  "summary_3lines": [
+    "手動やmablによる2000件のリグレッションテストがスプリントを圧迫していた課題を解消するため、Playwrightを用いたE2Eテストへ全面的に刷新した。",
+    "UIの細かなパターン網羅を捨て、ユーザーの目的達成導線に基づくユーザーストーリーベースでテストを再設計した。",
+    "リポジトリ管理による開発・QA間の目線合わせや、スプリント内での自動実行、プロダクトの速度改善などの成果を得た。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "大規模なE2Eテストの負債を解消し、スプリントに組み込むための実践的なアプローチやコードの工夫が具体的に解説されているため。",
+  "defer_reason": "E2Eテストの運用改善やリファクタリングに関する内容は、手動・自動テストの効率化に直面したタイミングで読んでも十分に価値があるため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "E2Eテスト",
+    "Playwright",
+    "リグレッションテスト",
+    "ユーザーストーリー",
+    "QA"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-04T22:08:11.225631Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}

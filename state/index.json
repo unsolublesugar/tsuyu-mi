@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-01T22:12:39.937775Z",
+  "last_run_at": "2026-12-04T22:08:28.796935Z",
   "items": {
     "1578146742": {
       "status": "pending",
@@ -335,7 +335,7 @@
       "content_hash": null,
       "reason": "fetch_failed: 非 HTML コンテンツ: application/pdf; charset=utf-8",
       "summarized_at": null,
-      "updated_at": "2026-12-01T22:12:39.934797Z"
+      "updated_at": "2026-12-04T22:08:28.795201Z"
     },
     "1783046248": {
       "status": "summarized",
@@ -398,7 +398,7 @@
       "content_hash": null,
       "reason": "fetch_failed: HTTP 403",
       "summarized_at": null,
-      "updated_at": "2026-12-01T22:12:37.157815Z"
+      "updated_at": "2026-12-04T22:08:26.355009Z"
     },
     "1868690546": {
       "status": "summarized",
@@ -532,6 +532,41 @@
       "reason": null,
       "summarized_at": "2026-12-01T22:12:34.398925Z",
       "updated_at": "2026-12-01T22:12:34.398923Z"
+    },
+    "1954289948": {
+      "status": "summarized",
+      "content_hash": "sha256:8946fd9d47f928de7283fdc371d57039f789fedb6aec524f863c8adcacf29a89",
+      "reason": null,
+      "summarized_at": "2026-12-04T22:08:07.190075Z",
+      "updated_at": "2026-12-04T22:08:07.190073Z"
+    },
+    "1954289633": {
+      "status": "summarized",
+      "content_hash": "sha256:fab3660d409f8e5a2f3a8d8fce648ed6b514a31b077a027653f8dc8ed229fc54",
+      "reason": null,
+      "summarized_at": "2026-12-04T22:08:11.225648Z",
+      "updated_at": "2026-12-04T22:08:11.225646Z"
+    },
+    "1954289511": {
+      "status": "summarized",
+      "content_hash": "sha256:73744f29ddd8be8cb0c497cf1c94d7a49aa4f46bb4822ead0c4179ed6006c578",
+      "reason": null,
+      "summarized_at": "2026-12-04T22:08:15.493147Z",
+      "updated_at": "2026-12-04T22:08:15.493145Z"
+    },
+    "1954288901": {
+      "status": "summarized",
+      "content_hash": "sha256:e206c833ffb99d63d67091e6677e5b16f67165bb9bb20689b89cd5d16a6f1071",
+      "reason": null,
+      "summarized_at": "2026-12-04T22:08:19.816565Z",
+      "updated_at": "2026-12-04T22:08:19.816563Z"
+    },
+    "1952266124": {
+      "status": "summarized",
+      "content_hash": "sha256:8bbf4b0af9e9ea25d9221f5188843a7d27f7a4abe3220462897a36494fba5113",
+      "reason": null,
+      "summarized_at": "2026-12-04T22:08:23.505177Z",
+      "updated_at": "2026-12-04T22:08:23.505175Z"
     }
   }
 }

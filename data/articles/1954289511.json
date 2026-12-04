@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1954289511,
+  "collection_id": 56182051,
+  "title": "AIエージェント元年に育休を取ったら、復職後の世界が別物になっていた話 - Alternative Architecture DOJO",
+  "url": "https://aadojo.alterbooth.com/entry/2026/12/03/000000",
+  "domain": "aadojo.alterbooth.com",
+  "created_at": "2026-12-03T15:41:16.228000Z",
+  "fetched_at": "2026-12-04T22:08:13.994974Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 3709,
+  "content_hash": "sha256:73744f29ddd8be8cb0c497cf1c94d7a49aa4f46bb4822ead0c4179ed6006c578",
+  "summary_input_type": "fulltext",
+  "topic": "1年強の育休から復職したエンジニアが、AIエージェントの普及やGitHubの進化といった開発現場の変化をキャッチアップした体験談",
+  "summary_3lines": [
+    "1年強の産休・育休から復職したエンジニアが、激変したAI中心の開発現場やGitHubの新機能に直面した体験を語る。",
+    "休職中は育児に専念し技術のアップデートを追えなかったが、復職後はAIの積極的な活用や実践的なインプットでキャッチアップを進めた。",
+    "ドキュメントの読み込みだけでなく実際に手を動かして試すことや、イベント登壇をアウトプットの場にすることが有効であったと振り返る。"
+  ],
+  "scores": {
+    "novelty": 1,
+    "relevance": 2,
+    "depth": 1,
+    "actionability": 1
+  },
+  "priority": "low",
+  "read_now_reason": "長期ブランクからの技術キャッチアップ手法や、AI前提の開発ワークフローへの適応プロセスについてリアルな視点が得られるため。",
+  "defer_reason": "個人の体験記やポエムの側面が強く、具体的なコードや設定手順などの技術的詳細が中心ではないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "育児休業",
+    "AIエージェント",
+    "GitHub Copilot",
+    "技術キャッチアップ",
+    "開発ワークフロー"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-04T22:08:15.493131Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}

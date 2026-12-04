@@ -1,0 +1,46 @@
+{
+  "raindrop_id": 1954289948,
+  "collection_id": 56182051,
+  "title": "マネジメントされる側の仕事は「文句」を言うこと",
+  "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+  "domain": "zenn.dev",
+  "created_at": "2026-12-03T15:42:09.624000Z",
+  "fetched_at": "2026-12-04T22:08:05.514829Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 3619,
+  "content_hash": "sha256:8946fd9d47f928de7283fdc371d57039f789fedb6aec524f863c8adcacf29a89",
+  "summary_input_type": "fulltext",
+  "topic": "マネジメントされる側が1on1で不満や違和感を「文句」として伝える重要性と、その具体的な伝え方",
+  "summary_3lines": [
+    "1on1を進捗報告だけで終わらせず、現場の違和感や不満を伝えることが部下の仕事であると主張している。",
+    "愚痴をそのまま言うのではなく「原因・影響・やりたいこと」という課題の形式に言い換えて上司に伝える方法を解説している。",
+    "自身のキャリアの方向性を会社や上司の期待に合わせるのではなく、マネジメントリソースとして積極的に活用すべきだと述べている。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "1on1の活用法や上司への効果的な不満・キャリアの伝え方が具体的にまとまっており、次回の面談からすぐに実践できるため。",
+  "defer_reason": "すでに上司と良好な関係を築けており、1on1で自身の本音やキャリアの相談が十分にできている場合は急いで読む必要はないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "1on1",
+    "マネジメント",
+    "キャリア",
+    "コミュニケーション"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-04T22:08:07.190057Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}
