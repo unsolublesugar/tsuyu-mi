@@ -45,8 +45,8 @@
         </div>
         <div class="header-right">
           <div class="stats">
-            <div class="stats-count"><strong id="stats-count">33</strong> / <span id="stats-total">33</span> 件を表示</div>
-            <div class="stats-sub">最終実行 2026-12-05 07:08</div>
+            <div class="stats-count"><strong id="stats-count">36</strong> / <span id="stats-total">36</span> 件を表示</div>
+            <div class="stats-sub">最終実行 2026-12-08 07:09</div>
           </div>
           <a href="https://app.raindrop.io/" target="_blank" rel="noopener" class="raindrop-link" title="Raindrop.io を開く">
             <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 48 48" width="22" height="22">
@@ -149,6 +149,223 @@
             
             <div class="reason defer">
               <span class="reason-label">後回し:</span> Swiftやサーバーサイドの実装予定がなく、概念的な理解だけで十分な場合は後回しにしてもよい。
+            </div>
+            
+            
+          </div>
+        </details>
+
+      </article>
+      
+      <article class="card priority-medium" data-priority="medium">
+        <div class="card-body">
+          <div class="card-main">
+            <div class="card-header">
+              <span class="priority-badge priority-medium"><span class="dot"></span>MEDIUM</span>
+              
+              <span class="domain">zenn.dev</span>
+              <span class="sep">·</span>
+              <span class="date">2026-12-08 01:12</span>
+            </div>
+
+            <h2 class="card-title">
+              <a href="https://zenn.dev/mediba/articles/8ac621d40b67da" target="_blank" rel="noopener">仕様書を、AI が読める形にした：取得・整形・振り分けの設計</a>
+            </h2>
+
+            
+            <ul class="summary">
+              
+              <li>社内wikiの仕様書をローカルのMarkdownに取得・整形し、AIが探索しやすい環境を構築した。</li>
+              
+              <li>AGENTS.mdを用いてAIに参照先の振り分けや「記載なし」の明記を指示し、根拠のない推測を抑制する。</li>
+              
+              <li>取得と整形の範囲の不一致や冪等性の課題など、実際の運用におけるつまずきと対策についても解説している。</li>
+              
+            </ul>
+            
+          </div>
+          <div class="score-panel">
+            <div class="score-total">スコア <strong>8</strong><span>/12</span></div>
+            <div class="axes">
+              <div class="axis"><span class="axis-label">新規性</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">関心の近さ</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">読む必要性</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">活用度</span><span class="bar"><span class="fill s2"></span></span></div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="keywords">
+          
+          <span class="keyword">AIエージェント</span>
+          
+          <span class="keyword">仕様書管理</span>
+          
+          <span class="keyword">Markdown</span>
+          
+          <span class="keyword">AGENTS.md</span>
+          
+          <span class="keyword">RAG</span>
+          
+        </div>
+        
+
+        <details class="reasons-toggle">
+          <summary>判定理由</summary>
+          <div class="reasons">
+            
+            <div class="reason read-now">
+              <span class="reason-label">今読む:</span> AIエージェントに社内ドキュメントを効率的かつ正確に参照させる具体的なディレクトリ設計や指示出しの手法が学べるため。
+            </div>
+            
+            
+            <div class="reason defer">
+              <span class="reason-label">後回し:</span> 社内wikiやAIエージェント（Claude Code等）を用いたドキュメント運用を行っていない場合は、現在の実務に直結しないため。
+            </div>
+            
+            
+          </div>
+        </details>
+
+      </article>
+      
+      <article class="card priority-medium" data-priority="medium">
+        <div class="card-body">
+          <div class="card-main">
+            <div class="card-header">
+              <span class="priority-badge priority-medium"><span class="dot"></span>MEDIUM</span>
+              
+              <span class="domain">dev.classmethod.jp</span>
+              <span class="sep">·</span>
+              <span class="date">2026-12-08 01:11</span>
+            </div>
+
+            <h2 class="card-title">
+              <a href="https://dev.classmethod.jp/articles/claude-code-sandbox-1password-cli/" target="_blank" rel="noopener">1Passwordに保存したAWSのアクセスキーをClaude Codeのサンドボックスの中で使ってみた | DevelopersIO</a>
+            </h2>
+
+            
+            <ul class="summary">
+              
+              <li>Claude Codeのサンドボックス環境において、平文の代わりに1Password経由でAWSアクセスキーを利用する検証を行った。</li>
+              
+              <li>1Password CLI接続に必要なサーバー管理設定（ネットワーク許可やMachLookup等）の具体例を示した。</li>
+              
+              <li>credential_process方式およびフォルダ範囲のShell Plugins方式であれば動作することを確認した。</li>
+              
+            </ul>
+            
+          </div>
+          <div class="score-panel">
+            <div class="score-total">スコア <strong>8</strong><span>/12</span></div>
+            <div class="axes">
+              <div class="axis"><span class="axis-label">新規性</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">関心の近さ</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">読む必要性</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">活用度</span><span class="bar"><span class="fill s2"></span></span></div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="keywords">
+          
+          <span class="keyword">Claude Code</span>
+          
+          <span class="keyword">1Password</span>
+          
+          <span class="keyword">AWS CLI</span>
+          
+          <span class="keyword">サンドボックス</span>
+          
+        </div>
+        
+
+        <details class="reasons-toggle">
+          <summary>判定理由</summary>
+          <div class="reasons">
+            
+            <div class="reason read-now">
+              <span class="reason-label">今読む:</span> Claude Codeのサンドボックスと1Password CLIを連携させる具体的な設定手順や注意点が詳細に解説されているため。
+            </div>
+            
+            
+            <div class="reason defer">
+              <span class="reason-label">後回し:</span> Claude Codeや1Password CLIを組み合わせて使用していない場合は、すぐに実践する必要がないため。
+            </div>
+            
+            
+          </div>
+        </details>
+
+      </article>
+      
+      <article class="card priority-medium" data-priority="medium">
+        <div class="card-body">
+          <div class="card-main">
+            <div class="card-header">
+              <span class="priority-badge priority-medium"><span class="dot"></span>MEDIUM</span>
+              
+              <span class="domain">levelset.space</span>
+              <span class="sep">·</span>
+              <span class="date">2026-12-08 01:11</span>
+            </div>
+
+            <h2 class="card-title">
+              <a href="https://levelset.space/posts/claude-duet-sessions/" target="_blank" rel="noopener">Claude Duet からできることがややこしい</a>
+            </h2>
+
+            
+            <ul class="summary">
+              
+              <li>Claude Duet からスレッドやクラウドセッション、ローカルのRCセッションを操作する仕組みや例外を検証した。</li>
+              
+              <li>セッション間通信の制約、承認カードやターン停止通知、信頼済みデバイス設定による影響などの挙動を整理した。</li>
+              
+              <li>Duetの起動カードを用いたセッション開始から、複数セッションを介したメッセージ中継の実用的な手順を解説している。</li>
+              
+            </ul>
+            
+          </div>
+          <div class="score-panel">
+            <div class="score-total">スコア <strong>8</strong><span>/12</span></div>
+            <div class="axes">
+              <div class="axis"><span class="axis-label">新規性</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">関心の近さ</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">読む必要性</span><span class="bar"><span class="fill s2"></span></span></div>
+              <div class="axis"><span class="axis-label">活用度</span><span class="bar"><span class="fill s2"></span></span></div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="keywords">
+          
+          <span class="keyword">Claude Duet</span>
+          
+          <span class="keyword">Claude Code</span>
+          
+          <span class="keyword">Remote Control</span>
+          
+          <span class="keyword">セッション管理</span>
+          
+          <span class="keyword">MCP</span>
+          
+        </div>
+        
+
+        <details class="reasons-toggle">
+          <summary>判定理由</summary>
+          <div class="reasons">
+            
+            <div class="reason read-now">
+              <span class="reason-label">今読む:</span> Claude DuetとClaude Codeの複雑な連携仕様や通信制限が実機検証ベースで詳細に解説されているため。
+            </div>
+            
+            
+            <div class="reason defer">
+              <span class="reason-label">後回し:</span> 特定のAIツール群の内部挙動に特化した検証記事であり、環境やアップデートによって仕様が変わる可能性があるため。
             </div>
             
             

@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1958842618,
+  "collection_id": 56182051,
+  "title": "Claude Duet からできることがややこしい",
+  "url": "https://levelset.space/posts/claude-duet-sessions/",
+  "domain": "levelset.space",
+  "created_at": "2026-12-07T16:11:43.730000Z",
+  "fetched_at": "2026-12-07T22:09:09.881285Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 15558,
+  "content_hash": "sha256:3fa967451e37a34d32bbf1837f89fdb0e5b87e0b0e98f007874904b18625b77f",
+  "summary_input_type": "fulltext",
+  "topic": "Claude Duet と Claude Code における各種セッション間の通信経路や起動・制御仕様の検証",
+  "summary_3lines": [
+    "Claude Duet からスレッドやクラウドセッション、ローカルのRCセッションを操作する仕組みや例外を検証した。",
+    "セッション間通信の制約、承認カードやターン停止通知、信頼済みデバイス設定による影響などの挙動を整理した。",
+    "Duetの起動カードを用いたセッション開始から、複数セッションを介したメッセージ中継の実用的な手順を解説している。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "Claude DuetとClaude Codeの複雑な連携仕様や通信制限が実機検証ベースで詳細に解説されているため。",
+  "defer_reason": "特定のAIツール群の内部挙動に特化した検証記事であり、環境やアップデートによって仕様が変わる可能性があるため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "Claude Duet",
+    "Claude Code",
+    "Remote Control",
+    "セッション管理",
+    "MCP"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-07T22:09:11.176984Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}

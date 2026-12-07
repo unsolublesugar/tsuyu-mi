@@ -1,0 +1,46 @@
+{
+  "raindrop_id": 1958842706,
+  "collection_id": 56182051,
+  "title": "1Passwordに保存したAWSのアクセスキーをClaude Codeのサンドボックスの中で使ってみた | DevelopersIO",
+  "url": "https://dev.classmethod.jp/articles/claude-code-sandbox-1password-cli/",
+  "domain": "dev.classmethod.jp",
+  "created_at": "2026-12-07T16:11:56.479000Z",
+  "fetched_at": "2026-12-07T22:09:05.855320Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 16865,
+  "content_hash": "sha256:f1e3c4d83856fe806047690c8585b82ab17a29d267dd509c38738e650e6b92f9",
+  "summary_input_type": "fulltext",
+  "topic": "Claude Codeのサンドボックス環境で1Passwordに保存したAWSアクセスキーを利用する方法の検証",
+  "summary_3lines": [
+    "Claude Codeのサンドボックス環境において、平文の代わりに1Password経由でAWSアクセスキーを利用する検証を行った。",
+    "1Password CLI接続に必要なサーバー管理設定（ネットワーク許可やMachLookup等）の具体例を示した。",
+    "credential_process方式およびフォルダ範囲のShell Plugins方式であれば動作することを確認した。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "Claude Codeのサンドボックスと1Password CLIを連携させる具体的な設定手順や注意点が詳細に解説されているため。",
+  "defer_reason": "Claude Codeや1Password CLIを組み合わせて使用していない場合は、すぐに実践する必要がないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "Claude Code",
+    "1Password",
+    "AWS CLI",
+    "サンドボックス"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-07T22:09:06.992973Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}

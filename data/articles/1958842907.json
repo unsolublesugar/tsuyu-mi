@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1958842907,
+  "collection_id": 56182051,
+  "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+  "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+  "domain": "zenn.dev",
+  "created_at": "2026-12-07T16:12:20.163000Z",
+  "fetched_at": "2026-12-07T22:09:01.981934Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 5841,
+  "content_hash": "sha256:953e04843d7879827b707f824390178633348de22864af2bfb1ce79c9eb59d6e",
+  "summary_input_type": "fulltext",
+  "topic": "社内wikiの仕様書をローカルのMarkdownに落とし込み、AIエージェントが正確に探索・参照できるようにする設計手法",
+  "summary_3lines": [
+    "社内wikiの仕様書をローカルのMarkdownに取得・整形し、AIが探索しやすい環境を構築した。",
+    "AGENTS.mdを用いてAIに参照先の振り分けや「記載なし」の明記を指示し、根拠のない推測を抑制する。",
+    "取得と整形の範囲の不一致や冪等性の課題など、実際の運用におけるつまずきと対策についても解説している。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "AIエージェントに社内ドキュメントを効率的かつ正確に参照させる具体的なディレクトリ設計や指示出しの手法が学べるため。",
+  "defer_reason": "社内wikiやAIエージェント（Claude Code等）を用いたドキュメント運用を行っていない場合は、現在の実務に直結しないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "AIエージェント",
+    "仕様書管理",
+    "Markdown",
+    "AGENTS.md",
+    "RAG"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-07T22:09:03.396092Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}
