@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1968062881,
+  "collection_id": 56182051,
+  "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+  "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+  "domain": "zenn.dev",
+  "created_at": "2026-12-15T23:34:36.486000Z",
+  "fetched_at": "2026-12-16T22:07:57.212094Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 6983,
+  "content_hash": "sha256:0ac92e004a5b2eb027937d2fdea94863a38db68c1cfd11e80ca0711778a63f31",
+  "summary_input_type": "fulltext",
+  "topic": "AI駆動開発における非決定論の多重化（Slop）を避け、決定論的なQuality Gateで検証を自動化する手法の提案",
+  "summary_3lines": [
+    "自然言語仕様書やAIによる多段レビューなど、非決定論的な工程を直列につなぐアプローチは失敗率を高める原因になると指摘している。",
+    "入口の自然言語による曖昧さを排し、振る舞いや法則をコードや構造化データとして機械的に検証する決定論的なQuality Gateを出口に置くべきだと主張している。",
+    "被害の大きさに応じたQuality Gateの設計や、AIに検査基準を改変させない隔離など、実践的な原則と自作の仕様記述言語を紹介している。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 3,
+    "depth": 2,
+    "actionability": 2
+  },
+  "priority": "medium",
+  "read_now_reason": "AI駆動開発における過剰なプロンプトやマルチエージェントの弊害に対する独自の視点と、決定論的Quality Gateという具体的な解決策が学べるため。",
+  "defer_reason": "開発現場のワークフロー改善に関する思想的な側面が強く、すぐに具体的なツール導入を行わない場合は後回しでも支障がないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "AI駆動開発",
+    "非決定論",
+    "Quality Gate",
+    "BDD",
+    "仕様駆動開発"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-16T22:07:59.094014Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}
