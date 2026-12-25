@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1977287594,
+  "collection_id": 56182051,
+  "title": "第三者検証から事業会社のQAマネージャーへ。半年で見えた「個の強さ」と「価値を示す言語化」 - hacomono TECH BLOG",
+  "url": "https://techblog.hacomono.jp/entry/2026/12/24/000000",
+  "domain": "techblog.hacomono.jp",
+  "created_at": "2026-12-24T02:37:27.736000Z",
+  "fetched_at": "2026-12-25T22:07:45.511346Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 4597,
+  "content_hash": "sha256:21fdfaa8d2eea3e828c31ec56665935bac0a7684ad77087fc328a0eb66405343",
+  "summary_input_type": "fulltext",
+  "topic": "第三者検証からSaaS事業会社のQAマネージャーへ転職した半年の振り返りと組織づくりの取り組み",
+  "summary_3lines": [
+    "前職の第三者検証とSaaS事業会社での売上や品質の定義の違い、入社時点のAI活用やE2E自動化の現状を分析。",
+    "マルチプロダクト化に伴う属人性の課題に対し、QAの価値の再定義や品質基準・ポリシーの言語化を推進。",
+    "AIスキルの定義やQAコーチングの導入を通じて、個人の強さを組織の力へと転換する今後の展望を提示。"
+  ],
+  "scores": {
+    "novelty": 1,
+    "relevance": 2,
+    "depth": 1,
+    "actionability": 1
+  },
+  "priority": "low",
+  "read_now_reason": "事業会社のQA組織における属人性の解消やAI活用の進め方を具体的に知りたい場合に参考になるから。",
+  "defer_reason": "個人の体験記や組織づくりの振り返りが中心であり、今すぐ実務に直結する技術的なノウハウではないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "QAマネージャー",
+    "SaaS",
+    "組織づくり",
+    "AI活用",
+    "テスト自動化"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-25T22:07:47.186960Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}

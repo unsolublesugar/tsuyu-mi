@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1977281474,
+  "collection_id": 56182051,
+  "title": "生成AI時代にウェブは本当に終わるのか？ 2026年末の現在地 | 天使やカイザーと呼ばれて",
+  "url": "https://www.eisbahn.jp/yoichiro/2026/12/web_and_generative_ai_in_2026.html",
+  "domain": "eisbahn.jp",
+  "created_at": "2026-12-24T02:26:26.402000Z",
+  "fetched_at": "2026-12-25T22:07:54.557589Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 15998,
+  "content_hash": "sha256:ee47d0abbbcc595daaf47f1197e21b526b7195bbedd1450857de88d79b8ce642",
+  "summary_input_type": "fulltext",
+  "topic": "生成AI時代におけるWeb技術の変容と、プラットフォームとしての本質的価値の再定義",
+  "summary_3lines": [
+    "検索トラフィック前提の経済モデルが揺らぐ中、BtoA形態を見据えたWebMCPやAP2などの新標準やプロトコル整備が進んでいる。",
+    "オンデバイスAIやMCP Appsの台頭に伴い、ブラウザのサンドボックスは信頼できないコードを安全に実行するインフラとして再評価されている。",
+    "コードの手打ち価値が低下する一方、HTTP・DOM・セキュリティなどWebプラットフォームの原理を学ぶ重要性は一層高まっている。"
+  ],
+  "scores": {
+    "novelty": 2,
+    "relevance": 3,
+    "depth": 2,
+    "actionability": 1
+  },
+  "priority": "medium",
+  "read_now_reason": "AI時代のWeb開発やアーキテクチャの未来像が技術仕様をベースに体系的に整理されており、今読むことで大きな示唆が得られるため。",
+  "defer_reason": "概念的な展望やトレンドの総括が中心であり、直近の開発ですぐに使える具体的な手順や設定コードを求めている場合は後回しでもよいため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "生成AI",
+    "Web標準",
+    "AIエージェント",
+    "MCP Apps",
+    "ブラウザサンドボックス"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2026-12-25T22:07:56.198017Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}
