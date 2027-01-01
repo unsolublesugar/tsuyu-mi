@@ -1,0 +1,47 @@
+{
+  "raindrop_id": 1986574469,
+  "collection_id": 56182051,
+  "title": "Claude Codeから見る2026年の振り返り",
+  "url": "https://zenn.dev/oikon/articles/claude-code-2026",
+  "domain": "zenn.dev",
+  "created_at": "2026-12-31T22:56:41.737000Z",
+  "fetched_at": "2027-01-01T22:07:44.117451Z",
+  "source_language": "",
+  "output_language": "ja",
+  "content_type": "article",
+  "content_status": "ok",
+  "fetch_status": "ok",
+  "extract_method": "trafilatura",
+  "content_chars": 17876,
+  "content_hash": "sha256:07802b40a4a9df0dda31177215635df6514a0f9bb8e451e65bc302b3f0af4813",
+  "summary_input_type": "fulltext",
+  "topic": "Claude Codeの2026年の進化とAIエージェント時代のエンジニアの役割変容についての振り返り",
+  "summary_3lines": [
+    "2026年のClaude Codeは、マルチエージェントオーケストレーションや長時間実行、音声入力など指数関数的な発展を遂げた。",
+    "コーディング作業の民主化やAIの進化に伴い、従来のソフトウェアエンジニアの役割や求められるスキルが変化しつつある。",
+    "AI時代においては、個別の文法よりも普遍的な設計力や体系的な知識の習得、組織的なAI活用が重要になると指摘している。"
+  ],
+  "scores": {
+    "novelty": 1,
+    "relevance": 2,
+    "depth": 2,
+    "actionability": 1
+  },
+  "priority": "low",
+  "read_now_reason": "AIエージェントの急速な進化が実務やエンジニアのキャリアに与える影響を多角的な視点から考察しており、自身のキャリア戦略を考える上で参考になるため。",
+  "defer_reason": "個人の振り返りや未来予測を中心としたポエム的要素が強く、今すぐ実践に使える具体的な手順や設定方法が含まれていないため。",
+  "drop_candidate": false,
+  "drop_reason": "",
+  "keywords": [
+    "Claude Code",
+    "AIエージェント",
+    "ソフトウェアエンジニア",
+    "マルチエージェント",
+    "キャリア"
+  ],
+  "model_provider": "gemini",
+  "model_name": "gemini-3.5-flash-lite",
+  "summarized_at": "2027-01-01T22:07:45.508405Z",
+  "manual_status": "untriaged",
+  "notes": ""
+}
